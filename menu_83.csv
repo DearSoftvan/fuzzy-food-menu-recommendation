@@ -1,0 +1,84 @@
+id,food,price_idr,taste,rating,preference
+1,Ayam Geprek,14000,Spicy,80,48.28
+2,Bakpau Coklat,5000,Sweet,100,41.66
+3,Gule,22000,Salty,100,60
+4,Klepon,10000,Sweet,80,51.66
+5,Bakmi,13000,Salty,100,46.66
+6,NasGor Spesial,25000,Spicy,100,48.33
+7,Rendang Sapi,25000,Salty,100,60
+8,Sate Ayam,30000,Sweet,60,50
+9,Gado gado,18000,Spicy,100,48.17
+10,Soto ayam,12000,Salty,60,50
+11,AyamGorengKremes,15000,Salty,100,60
+12,Ikan Bakar Pedas,19000,Spicy,40,49.18
+13,Pepes Ikan Mas,14000,Salty,100,53.6
+14,Gudeg,17000,Salty,100,50.4
+15,Rawon,16000,Salty,80,48.8
+16,Tongseng Kambing,27000,Salty,80,50
+17,Pempek,23000,Sweet,100,47.69
+18,Bika Ambon,20000,Sweet,80,48.33
+19,Kerak Telor,15000,Salty,100,60
+20,Lontong Sayur,12000,Salty,40,53.33
+21,Sop Buntut,15500,Salty,100,56.4
+22,Nasi Uduk,13000,Salty,60,49.11
+23,Ayam Betutu,15000,Salty,100,48.33
+24,Bubur Ayam,15000,Salty,40,53.33
+25,Nasi padang,18000,Salty,100,46.66
+26,Ikan Goreng lombok,16000,Salty,100,45.66
+27,Pindang Patin,30000,Salty,20,40
+28,Sayur Asem,8000,Sour,40,56
+29,Urap,10000,Salty,80,50
+30,Tumis Kangkung,13000,Salty,80,46.66
+31,Perkedel Kentang,5000,Salty,40,40
+32,Semur Ayam,12000,Salty,100,50.4
+33,Opor Ayam,25000,Salty,80,50
+34,Ayam rica rica,22000,Spicy,100,55.38
+35,Ikan Bumbu Kuning,19000,Salty,60,54.33
+36,Sate lilit,16000,Salty,40,54.33
+37,Seruit,19000,Salty,100,45.66
+38,Mie Aceh,16000,Salty,80,54.33
+39,Soto Banjar,15000,Salty,80,50
+40,Nasi Liwet,18000,Salty,60,50.8
+41,Pecel Lele,13000,Spicy,80,48.17
+42,Soto Kudus,30000,Salty,40,50
+43,Soto Betawi,25000,Salty,100,46.66
+44,Soto Cingur,13000,Salty,80,46.66
+45,Soto Tangkar,14000,Salty,100,53.6
+46,Soto Daging,13000,Salty,60,50
+47,Soto Ceker,15000,Salty,40,53.33
+48,Soto AyamKampung,17000,Salty,80,46.66
+49,Soto Bening,16000,Sweet,60,48.28
+50,Soto Kaki Sapi,15000,Salty,100,60
+51,Soto Jeroan,29000,Salty,60,40
+52,Soto Santan,14000,Salty,40,54.33
+53,Soto Kambing,20000,Salty,60,53.33
+54,Soto Tauco,23000,Spicy,100,48.33
+55,Soto Seger,16000,Spicy,100,46.92
+56,Sop Kimlo,12000,Salty,20,57.33
+57,Soto Mie,14000,Salty,40,57.33
+58,Soto Rempah,13000,Salty,80,46.66
+59,Soto Kerbau,23000,Salty,100,60
+60,Soto Iwak,13000,Salty,100,49.11
+61,Soto Iwak,13000,Salty,80,48.33
+62,Soto Lethok,15000,Salty,80,42.66
+63,Seblak,14000,Spicy,80,46.92
+64,Soto Sayur,13000,Salty,40,53.33
+65,Sate Domba,20000,Salty,80,53.33
+66,Sate Ponorogo,13000,Salty,60,50
+67,Sate Ambal,14000,Sweet,60,48.33
+68,Sate Blora,15000,Sweet,60,50
+69,Sate Kambing Muda,30000,Salty,100,60
+70,Sate Usus,19000,Spicy,100,46.92
+71,Sate Ati Ampela,14000,Salty,40,54.33
+72,Sate Kulit,14000,Salty,60,49.33
+73,Sate Telur Puyuh,30000,Salty,100,46.66
+74,Lapis Tugu,20000,Sweet,100,48.33
+75,Terang Bulan,20000,Sweet,100,48.33
+76,Pisang Keju,19000,Sweet,80,49.11
+77,Kue Pisang,12000,Sweet,80,49.11
+78,Lemet,14000,Sweet,100,53.66
+79,Nastar UbiUngu,15000,Sweet,100,48.33
+80,Bolu Ubi Ungu,20000,Sweet,100,48.33
+81,Bolu Pisang,16000,Sweet,100,41.66
+82,Bolu Gulung,17000,Sweet,100,48.17
+83,Roti Bakar,12000,Sweet,100,50.4

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this reproduction, please cite it and acknowledge the original research paper listed under references."
+title: "Fuzzy Food Menu Recommendation: Tsukamoto FIS Reproduction"
+authors:
+  - given-names: Safvan
+    family-names: ÖZTÜRK
+type: software
+references:
+  - type: article
+    title: "Penerapan Logika Fuzzy Dalam Aplikasi Sistem Pendukung Keputusan Berbasis Web Untuk Rekomendasi Menu Makanan Di Jawa Timur"
+    authors:
+      - given-names: Yosep Agus
+        family-names: Pranoto
+      - given-names: Suryo Adi
+        family-names: Wibowo
+      - given-names: Nurlaily
+        family-names: Vendyansyah
+      - given-names: Kartiko Ardi
+        family-names: Widodo
+    journal: "Jurnal Ilmiah Penelitian dan Pembelajaran Informatika"
+    year: 2026
+    volume: 11
+    issue: 3
+    start: 2202
+    end: 2216
+    doi: 10.29100/jipi.v11i3.10175
