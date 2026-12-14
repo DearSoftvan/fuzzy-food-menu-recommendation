@@ -22,3 +22,6 @@ __pycache__/
 # Temporary files
 *.log
 *.tmp
+
+# Generated offline experiment figures
+/figures/

@@ -7,9 +7,9 @@ from pathlib import Path
 from decimal import Decimal
 from collections import defaultdict
 import csv
-from experiment_02 import fuzzify, infer
+from .experiment_02 import fuzzify, infer
 
-DATA = Path(__file__).with_name('menu_83.csv')
+DATA = Path(__file__).resolve().parents[1] / 'data' / 'menu_83.csv'
 TABLE5_IDS = (1, 6, 9, 12, 23, 34, 41, 54, 55, 63, 70)
 EXPECTED_GAPS = ('5.32','5.27','5.43','4.42','5.27','1.78','5.43','5.27','6.68','6.68','6.68')
 

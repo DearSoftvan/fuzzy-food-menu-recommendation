@@ -8,8 +8,8 @@ from decimal import Decimal
 from pathlib import Path
 import numpy as np
 import matplotlib.pyplot as plt
-from experiment_02 import fuzzify, infer, self_test
-from experiment_03 import load_menu, rank
+from .experiment_02 import fuzzify, infer, self_test
+from .experiment_03 import load_menu, rank
 
 
 def main():
@@ -18,7 +18,7 @@ def main():
     parser.add_argument('--model', choices=['example', 'literal'], default='example')
     args = parser.parse_args()
     self_test()
-    folder = Path(__file__).resolve().parent / 'figures' / args.model
+    folder = Path(__file__).resolve().parents[1] / 'figures' / args.model
     folder.mkdir(parents=True, exist_ok=True)
     def save(fig, name):
         fig.tight_layout()

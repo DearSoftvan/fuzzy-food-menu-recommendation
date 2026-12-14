@@ -4,7 +4,7 @@ from decimal import Decimal
 import csv
 from collections import defaultdict
 
-DATA = Path(__file__).with_name('menu_83.csv')
+DATA = Path(__file__).resolve().parents[1] / 'data' / 'menu_83.csv'
 TABLE5_IDS = (1, 6, 9, 12, 23, 34, 41, 54, 55, 63, 70)
 
 

@@ -1,7 +1,7 @@
 """Presentation-only SVG graphics; all membership and inference maths from fuzzy_model."""
 from html import escape
 from functools import lru_cache
-from fuzzy_model import DOMAINS, OUTPUT_LOW, OUTPUT_HIGH, memberships, calculate, NoActiveRuleError
+from .fuzzy_model import DOMAINS, OUTPUT_LOW, OUTPUT_HIGH, memberships, calculate, NoActiveRuleError
 
 COLORS = ('#087e8b', '#b56c13', '#6555ba', '#b43c66')
 
